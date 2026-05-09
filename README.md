@@ -1,0 +1,5 @@
+This is the repository for the project Explainabale RL and Competence Assessment for CS-584. The repository contains all the code, the data used and the trained models.<br>
+
+The paper implements the IXDRL Framework, proposed in [**IxDRL: A Novel Explainable Deep Reinforcement Learning Toolkit based on Analyses of Interestingness** by Pedro Sequeira, Melinda Gervasio](https://arxiv.org/abs/2307.08933) to perform an interestingness based competence analysis of a small DQN trained on the [Lunar Lander](https://gymnasium.farama.org/environments/box2d/lunar_lander/) toy environment. This is done to make the model explainable and understand its learning patterns and progress, find situations where it works well and where it struggles, understand how quickly it moves towards or away from its goals and how 'surprised' the model becomes when it encounters something.<br>
+
+The project is implemented in the CS584_project_AmanSavaria.ipynb notebook. The project presentation can be found here, and it performs an analysis and draws conclusions on the model's performance.
