@@ -1,0 +1,17 @@
+Links to saved models and traces, and where to store them to run the project:
+1. Saved model: 
+    - All the models that were trained during tuning are saved as a dictionary in the file LUNARFINALDICT.pkl.
+    - To get the model used in the project, the key to use is 'LR: 0.0001 | EPS_DECAY: 1500'. From this, get the model saved with the key: 'policy_net'
+    - Link: https://drive.google.com/file/d/1xyEMOUVAkSY0j735vVXNaSvWRjlY1ryQ/view?usp=sharing
+    - The pkl file can be downloaded using the link and then it needs to be pasted in the tuning folder.
+
+2. Traces:
+    - The traces are 100 pickle files that are zipped together.
+    - Link: https://drive.google.com/file/d/1-L30Lq3k4Pt4lIUmyVhcedrNfH5nIkMA/view?usp=sharing
+    - All the 100 trace pickle files need to be extracted and placed in the traces folder. Please ensure that the folder contains only the trace pickle files and nothing else 
+    as the code goes through all the files in the folder and keeping any non trace pickle file in it will throw errors.
+
+3. Gifs:
+    - This isnt really a model or even being used anywhere. This is a zip that contains gifs of the model controlling the lander for each trace.
+    - Link: https://drive.google.com/file/d/1pF1tbthN2WM6S--i9_f7etzHONrPgVNg/view?usp=sharing
+    - These can be extracted in the gids folder.
